@@ -1,0 +1,43 @@
+{
+  "author": {
+    "id": "au-mwz4y4jshbre",
+    "keyId": "68fdba8f057b",
+    "name": "AFFerry"
+  },
+  "category": "玩法",
+  "changelog": "",
+  "conflicts": [],
+  "delisted": false,
+  "description": "在任意星系打开市场都能浏览当前星系筛选范围+伏尔戈星域对应筛选范围(以Jita IV 星系为中心）的订单，订单操作判定范围仍然遵循原版逻辑",
+  "displayName": "ViewJITAorders",
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-viewjitaorders/releases/download/v1.2.1/evejs-viewjitaorders-1.2.1.zip"
+    }
+  ],
+  "evejsVersions": [
+    "261126.x"
+  ],
+  "featured": false,
+  "highlights": [],
+  "history": [],
+  "id": "evejs-viewjitaorders",
+  "publishedAt": "2026-12-02",
+  "readme": [
+    "> **状态**：功能可用。问题 1（只有星域档才显示物品清单）已修复；\n> 问题 2（切换范围后额外订单可能残留，见 [已知限制](#已知限制)）为**接受的已知限制**。\n> 当前版本 **v1.2.1**。",
+    "在**任意星系**打开市场，都能按当前筛选范围额外看到 Jita 那边的盘口：",
+    "| 筛选范围 | 额外并入的内容 |\n|---|---|\n| **空间站** | Jita IV - 卫星 4 - 加达里海军组装车间（`60003760`）的市场订单 |\n| **星系** | Jita 星系（`30000142`）的市场订单 |\n| **星域** | 伏尔戈星域（`10000002`）的市场订单 |",
+    "「显示市场有售物品」的筛选（只显示有货的）也一并判断 Jita 对应档。",
+    "**订单操作判定范围仍然是原版逻辑。** 你能不能在某地下单/吃单，\n仍然只由你的技能等级和当前位置决定。"
+  ],
+  "repo": "https://github.com/ZherryAbyss/evejs-mod-evejs-viewjitaorders",
+  "requiresRestart": true,
+  "sha256": "30caa62b20d44e7b751001160aa2c48b6212feaee27fc6541a90555e2dd48aff",
+  "sizeBytes": 73563,
+  "tags": [
+    "市场"
+  ],
+  "version": "1.2.1"
+}
